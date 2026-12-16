@@ -4,6 +4,7 @@ import { getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/terms" },
   title: "Terms",
   description: "Terms of service and refund policy.",
 };

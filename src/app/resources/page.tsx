@@ -8,6 +8,7 @@ import { getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/resources" },
   title: "Resources",
   description:
     "Free guides and The Build Letter: practical business, wealth and legacy insights.",

@@ -6,6 +6,7 @@ import { getProducts, getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/products" },
   title: "Products",
   description:
     "Three ways to work with Lami: live cohorts, self-paced, and 1:1 mentorship.",

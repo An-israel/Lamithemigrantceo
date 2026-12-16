@@ -4,6 +4,7 @@ import { getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy" },
   title: "Privacy policy",
   description: "How Lami the Migrant CEO handles your data.",
 };

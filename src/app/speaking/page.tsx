@@ -6,6 +6,7 @@ import { getTestimonials, getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/speaking" },
   title: "Speaking",
   description:
     "Book Lami to inspire action, not just applause. Keynotes on migration, rebuilding, business, wealth and legacy.",

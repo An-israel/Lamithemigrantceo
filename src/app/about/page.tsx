@@ -21,6 +21,7 @@ const GALLERY_GRID_CLASS: Record<number, string> = {
 };
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
   title: "The Story Behind The Migrant CEO",
   description:
     "Temitope Olamide Oni Mole, known publicly as Lami the Migrant CEO, is an entrepreneur, educator, speaker and community builder.",

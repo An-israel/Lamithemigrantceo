@@ -6,6 +6,7 @@ import { getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/ecosystem" },
   title: "The Ecosystem",
   description:
     "GBG Wholesale Hub, African Women Builds, GBG Academy, Build Her Empire Live and future ventures.",

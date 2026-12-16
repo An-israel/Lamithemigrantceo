@@ -8,6 +8,7 @@ import { getImpactStats } from "@/lib/content";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/impact" },
   title: "Impact",
   description:
     "Over 500 people directly supported, impact approaching 1,000. Real numbers and real business stories.",

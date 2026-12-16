@@ -6,6 +6,7 @@ import { getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/movement" },
   title: "The Movement",
   description:
     "African women build more than businesses. The vision and manifesto behind African Women Builds.",

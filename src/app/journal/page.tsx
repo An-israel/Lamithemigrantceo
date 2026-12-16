@@ -7,6 +7,7 @@ import { getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/journal" },
   title: "The Build Journal",
   description:
     "Articles on business, migration, wealth and legacy, plus behind-the-scenes thought leadership.",
