@@ -17,7 +17,11 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const b = await getBundleBySlug(params.slug);
   if (!b) return { title: "Bundle not found" };
-  return { title: b.name, description: b.description };
+  return {
+    title: b.name,
+    description: b.description,
+    alternates: { canonical: `/wholesale/${b.slug}` },
+  };
 }
 
 export async function generateStaticParams() {

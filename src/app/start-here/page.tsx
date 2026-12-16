@@ -5,6 +5,7 @@ import { getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/start-here" },
   title: "Start Here",
   description:
     "What are you here to build? Choose your path and get pointed to the right next step.",

@@ -6,6 +6,7 @@ import { getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/wholesale" },
   title: "GBG Wholesale Hub",
   description:
     "Buy vetted jewelry and accessory bundles at wholesale and resell at a margin you can see.",

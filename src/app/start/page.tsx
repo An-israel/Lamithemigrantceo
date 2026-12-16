@@ -7,6 +7,7 @@ import { BioLinkCard } from "@/components/BioLinkCard";
 import { NewsletterForm } from "@/components/NewsletterForm";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/start" },
   title: "Links",
   description: "Everywhere to find Lami the Migrant CEO.",
   robots: { index: true, follow: true },

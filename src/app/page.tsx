@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink } from "@/components/Button";
@@ -7,6 +8,12 @@ import { AuthorityStrip } from "@/components/AuthorityStrip";
 import { NewsletterForm } from "@/components/NewsletterForm";
 import { getTestimonials, getSettings, getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
+
+// The homepage keeps the root layout's title and description; this only
+// names its one true address so Google does not pick between URL variants.
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
 
 // §6.1 Choose your path — copy for each card lives in contentRegistry.ts
 // (home.paths.N.*), only the routing stays here.

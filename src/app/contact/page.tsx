@@ -5,6 +5,7 @@ import { getSettings, getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "Contact",
   description:
     "Speaking, media, partnerships, consulting or general enquiries: reach Lami the right way.",

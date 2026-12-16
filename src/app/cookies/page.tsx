@@ -4,6 +4,7 @@ import { getSiteContent } from "@/lib/data";
 import { content } from "@/lib/contentRegistry";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/cookies" },
   title: "Cookie policy",
   description: "How Lami the Migrant CEO uses cookies and storage.",
 };
